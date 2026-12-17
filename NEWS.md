@@ -8,6 +8,7 @@
 * Switched legacy ICD-9-CM CDC downloads from FTP to HTTPS.
 * Restored compatibility with modern R and C++ toolchains: fixed compilation errors under clang 17 (#218), and resolved `R CMD check` failures on R 4.1+, including replacing the autoconf build with a static `Makevars` (#219).
 * Fixed the `icd.interact` setting returning `NA` on its first use in a session, plus other minor issues found while testing this release.
+* Fixed `comorbid()` ignoring decimal ICD-10 maps (#221, thanks @chenyangsu).
 
 ## Version 4.0.9.9000
 
