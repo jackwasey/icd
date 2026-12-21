@@ -12,8 +12,6 @@ guess_version(x, short_code, ...)
 \item{short_code}{single logical value which determines whether the ICD-9
 code provided is in short (\code{TRUE}) or decimal (\code{FALSE}) form.
 Where reasonable, this is guessed from the input data.}
-
-\item{n}{number of elements or rows to sample}
 }
 \description{
 The guess is indeed a guess and can be wrong. There are some codes which

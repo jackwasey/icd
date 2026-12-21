@@ -112,7 +112,7 @@
 #'   } }
 #' @docType package
 #' @name icd-package
-#' @aliases icd icd-package package-icd package-icd9 icd9-package icd10-package
+#' @aliases icd icd-package package-icd package-icd9
 #'   package-icd10
 #' @author Jack O. Wasey \email{jack@@jackwasey.com}
 #' @keywords misc utilities internal

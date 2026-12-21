@@ -6,8 +6,6 @@
 \alias{icd}
 \alias{package-icd}
 \alias{package-icd9}
-\alias{icd9-package}
-\alias{icd10-package}
 \alias{package-icd10}
 \title{icd: Comorbidity Calculations and Tools for ICD-9 and ICD-10 Codes}
 \description{

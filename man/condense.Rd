@@ -21,27 +21,17 @@ icd9_condense_decimal(
 )
 }
 \arguments{
-\item{short_code}{single logical value which determines whether the ICD-9
-code provided is in short (\code{TRUE}) or decimal (\code{FALSE}) form.
-Where reasonable, this is guessed from the input data.}
-
-\item{...}{arguments passed on to other functions}
-
-\item{icd9}{is
+\item{x}{is
 a character vector or factor of ICD-9 codes. If fewer than five characters
 is given in a code, then the digits are greedily assigned to hundreds, then
 tens, then units, before the decimal parts. E.g., \code{10} becomes
 \code{010}, not \code{0010} or \code{00010}.}
 
-\item{icd9Short}{is a character vector of ICD-9 codes. If fewer than five
-characters is given in a code, then the digits are greedily assigned to
-hundreds, then tens, then units, before the decimal parts. E.g., \code{10}
-becomes \code{010}, not \code{0010} or \code{00010}.}
+\item{short_code}{single logical value which determines whether the ICD-9
+code provided is in short (\code{TRUE}) or decimal (\code{FALSE}) form.
+Where reasonable, this is guessed from the input data.}
 
-\item{character}{vector of ICD-9 codes. If fewer than five
-characters is given in a code, then the digits are greedily assigned to
-hundreds, then tens, then units, before the decimal parts. E.g., \code{10}
-becomes \code{010}, not \code{0010} or \code{00010}.}
+\item{...}{arguments passed on to other functions}
 }
 \description{
 These functions take a set of ICD codes, and look for parent ICD codes in the
