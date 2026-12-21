@@ -99,7 +99,7 @@ icd:::is_valid_major(c(
 ))
 }
 \seealso{
-\url{http://www.stata.com/users/wgould/icd9/icd9.hlp}
+\url{https://www.stata.com/users/wgould/icd9/icd9.hlp}
   \url{http://www.sascommunity.org/wiki/Validate_the_format_of_ICD-9_codes}
 }
 \concept{ICD9 validation}

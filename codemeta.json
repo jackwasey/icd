@@ -263,6 +263,6 @@
   "fileSize": "21902.975KB",
   "relatedLink": "https://jackwasey.github.io/icd/",
   "releaseNotes": "https://github.com/jackwasey/icd/blob/main/NEWS.md",
-  "contIntegration": ["https://github.com/jackwasey/icd/actions/workflows/R-CMD-check.yaml", "https://codecov.io/github/jackwasey/icd?branch=main"],
-  "developmentStatus": ["https://www.tidyverse.org/lifecycle/#stable", "https://www.repostatus.org/#active"]
+  "contIntegration": ["https://github.com/jackwasey/icd/actions/workflows/R-CMD-check.yaml", "https://app.codecov.io/github/jackwasey/icd?branch=main"],
+  "developmentStatus": ["https://lifecycle.r-lib.org/articles/stages.html#stable", "https://www.repostatus.org/#active"]
 }

@@ -32,7 +32,9 @@
 #' @return data frame with \code{icd9}, \code{short_desc} and \code{long_desc}
 #'   columns. \code{NA} is placed in \code{long_desc} when not available.
 #' @source
-#' http://www.cms.gov/Medicare/Coding/ICD9ProviderDiagnosticCodes/codes.html
+# nolint start
+#' https://www.cms.gov/medicare/coding-billing/icd-10-codes/icd-9-cm-diagnosis-procedure-codes-abbreviated-and-full-code-titles
+# nolint end
 #' @keywords internal datagen
 #' @noRd
 .icd9cm_parse_leaf_descs <- function(...) {

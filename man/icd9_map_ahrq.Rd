@@ -10,8 +10,8 @@
 list of character vectors
 }
 \source{
-\url{http://www.hcup-us.ahrq.gov/toolssoftware/comorbidity/comorbidity.jsp}
-\url{http://www.hcup-us.ahrq.gov/toolssoftware/comorbidityicd10/comorbidity_icd10.jsp}
+\url{https://hcup-us.ahrq.gov/toolssoftware/comorbidity/comorbidity.jsp}
+\url{https://hcup-us.ahrq.gov/toolssoftware/comorbidityicd10/comorbidity_icd10.jsp}
 }
 \description{
 These mappings of comorbidities to ICD-9 and ICD-10 codes are derived

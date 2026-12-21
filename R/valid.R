@@ -315,7 +315,7 @@ set_re_globals()
 #'   \code{'icd10'}, \code{'icd10cm'} etc then perform appropriate validation.
 #' @template whitespace_ok
 #' @template dotdotdot
-#' @seealso \url{http://www.stata.com/users/wgould/icd9/icd9.hlp}
+#' @seealso \url{https://www.stata.com/users/wgould/icd9/icd9.hlp}
 #'   \url{http://www.sascommunity.org/wiki/Validate_the_format_of_ICD-9_codes}
 #' @family ICD9 validation
 #' @return logical vector with \code{TRUE} or \code{FALSE} for each ICD code

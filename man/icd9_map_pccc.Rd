@@ -17,12 +17,11 @@ set of 'fixed' codes. (See reference).
 Feudtner C, Feinstein JA, Zhong W, Hall M, Dai D.
   Pediatric complex chronic conditions classification system version
   2: updated for ICD-10 and complex medical technology dependence and
-  transplantation. BMC Pediatr. 2014 Aug8;14:199. doi:
-  10.1186/1471-2431-14-199.
-  \url{https://www.ncbi.nlm.nih.gov/pubmed/25102958}
+  transplantation. BMC Pediatr. 2014 Aug8;14:199.
+  \doi{10.1186/1471-2431-14-199}
 }
 \seealso{
-\url{https://feudtnerlab.research.chop.edu/ccc_version_2.php}
+\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC4134331/}
 
 Other comorbidity maps:
 \code{\link{icd10_map_ahrq_pcs}},

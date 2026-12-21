@@ -29,10 +29,10 @@ HCCs. This mapping can change over time. It remained the same from
 Pope, Gregory C., et al. "Diagnostic cost group
   hierarchical condition category models for Medicare risk
   adjustment." Health Economics Research, Inc. Waltham, MA (2000).
-  \url{https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Reports/Downloads/Pope_2000_2.pdf}
+  \url{https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reports/downloads/pope_2000_2.pdf}
 
   Risk Adjustment, Centers for Medicare and Medicaid Services
-  \url{https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/Risk-Adjustors.html}
+  \url{https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/risk-adjustment}
 }
 \seealso{
 \code{\link{comorbid_hcc}} \code{\link{icd9_comorbid_hcc}}

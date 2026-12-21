@@ -26,13 +26,13 @@ along with icd. If not, see <http:#www.gnu.org/licenses/>.
 
 [![CRAN](https://www.r-pkg.org/badges/version/icd
 "CRAN")](https://cran.r-project.org/package=icd)
-[![lifecycle](https://img.shields.io/badge/lifecycle-stable-blue.svg)](https://www.tidyverse.org/lifecycle/#stable)
+[![lifecycle](https://img.shields.io/badge/lifecycle-stable-blue.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Project Status: Active – The project has reached a stable, usable
 state and is being actively
 developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![R-CMD-check](https://github.com/jackwasey/icd/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jackwasey/icd/actions/workflows/R-CMD-check.yaml)
 [![codecov.io](https://codecov.io/github/jackwasey/icd/coverage.svg?branch=main
-"Code Coverage")](https://codecov.io/github/jackwasey/icd?branch=main)
+"Code Coverage")](https://app.codecov.io/github/jackwasey/icd?branch=main)
 [![CII Best
 Practices](https://bestpractices.coreinfrastructure.org/projects/2092/badge)](https://bestpractices.coreinfrastructure.org/projects/2092)
 [![Dependencies](https://tinyverse.netlify.com/badge/icd)](https://cran.r-project.org/package=icd)
@@ -62,9 +62,9 @@ health, epidemiology, clinical research, nutrition, journalism, health
 administration, insurance, and more. I’m grateful for contact from
 people in these fields for their feedback and code contributions, and
 I’m pleased to say that `icd` has been used in works like the
-[Pulitzer finalist](http://www.pulitzer.org/finalists/staff-propublica)
+[Pulitzer finalist](https://www.pulitzer.org/finalists/staff-propublica)
 work on [maternal
-death](http://www.pulitzer.org/finalists/staff-propublica) by
+death](https://www.pulitzer.org/finalists/staff-propublica) by
 [ProPublica](https://www.propublica.org).
 
 ## Features

@@ -16,21 +16,11 @@
 \title{ICD-9-CM diagnosis codes including leaf nodes and branch names up to the
 three-digit codes.}
 \source{
-\url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icd9cm.asp}
-
 Rich text descriptions here:
-  \url{http://www.cdc.gov/nchs/icd/icd9cm.htm}
-  \url{http://www.cms.gov/Medicare/Coding/ICD9ProviderDiagnosticCodes/codes.html}
+  \url{https://archive.cdc.gov/www_cdc_gov/nchs/icd/icd9cm.htm}
+  \url{https://www.cms.gov/medicare/coding-billing/icd-10-codes/icd-9-cm-diagnosis-procedure-codes-abbreviated-and-full-code-titles}
    This page has versions 23 to 32 (2005 to 2014). At present, only the 2014
   data is included in this package.
-
-\url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icd9abb.asp}
-
-\url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icd9cm.asp}
-
-\url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icdcm.asp}
-
-\url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icd9abb.asp}
 }
 \description{
 Unlike \code{\link{get_icd9cm2014_leaf}} and friends, these data frames

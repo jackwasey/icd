@@ -33,7 +33,7 @@
 #' @param year from 1996 to 2012 (this is what CDC has published). Only 2012
 #'   implemented thus far
 #' @param save_pkg_majors logical
-#' @source \url{https://www.cdc.gov/nchs/icd/icd9cm.htm} Navigate to
+#' @source \url{https://archive.cdc.gov/www_cdc_gov/nchs/icd/icd9cm.htm} Navigate to
 #'   'Dtab12.zip' in the 2011 data. and similar files run from 1996 to 2011.
 #' @keywords internal datagen
 #' @noRd

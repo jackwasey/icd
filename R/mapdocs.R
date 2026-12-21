@@ -12,8 +12,8 @@
 #' @keywords datasets
 #' @format list of character vectors
 #' @source
-#' \url{http://www.hcup-us.ahrq.gov/toolssoftware/comorbidity/comorbidity.jsp}
-#' \url{http://www.hcup-us.ahrq.gov/toolssoftware/comorbidityicd10/comorbidity_icd10.jsp}
+#' \url{https://hcup-us.ahrq.gov/toolssoftware/comorbidity/comorbidity.jsp}
+#' \url{https://hcup-us.ahrq.gov/toolssoftware/comorbidityicd10/comorbidity_icd10.jsp}
 #' @name icd9_map_ahrq
 #' @aliases ahrq icd10_map_ahrq
 NULL
@@ -42,7 +42,7 @@ NULL
 #'   Cynthia A. Beck, Thomas E. Feasby, and William A. Ghali. "Coding
 #'   Algorithms for Defining Comorbidities in ICD-9-CM and ICD-10
 #'   Administrative Data." Medical Care 43, no. 11 (November 1, 2005):
-#'   1130-39. \url{http://www.ncbi.nlm.nih.gov/pubmed/16224307}
+#'   1130-39. \doi{10.1097/01.mlr.0000182534.19832.83}
 #'   \url{http://web.archive.org/web/20110225042437/http://www.chaps.ucalgary.ca/sas}
 #'
 #'
@@ -66,7 +66,7 @@ NULL
 #'   Cynthia A. Beck, Thomas E. Feasby, and William A. Ghali. "Coding
 #'   Algorithms for Defining Comorbidities in ICD-9-CM and ICD-10
 #'   Administrative Data." Medical Care 43, no. 11 (November 1, 2005):
-#'   1130-39. \url{http://www.ncbi.nlm.nih.gov/pubmed/16224307}
+#'   1130-39. \doi{10.1097/01.mlr.0000182534.19832.83}
 #'   \url{http://web.archive.org/web/20110225042437/http://www.chaps.ucalgary.ca/sas}
 #'
 #'
@@ -92,8 +92,7 @@ NULL
 #' @references Sharabiani, Mansour T. A., Paul Aylin, and Alex Bottle.
 #'   "Systematic Review of Comorbidity Indices for Administrative Data."
 #'   Medical Care December 2012 50, no. 12 (2012): 1109-18.
-#'   doi:10.1097/MLR.0b013e31825f64d0.
-#'   \url{http://www.ncbi.nlm.nih.gov/pubmed/22929993}
+#'   \doi{10.1097/MLR.0b013e31825f64d0}
 #'
 #'   Elixhauser, Anne, Claudia Steiner, D. Robert Harris, and Rosanna M.
 #'   Coffey. "Comorbidity Measures for Use with Administrative Data."
@@ -129,10 +128,10 @@ NULL
 #' @references Pope, Gregory C., et al. "Diagnostic cost group
 #'   hierarchical condition category models for Medicare risk
 #'   adjustment." Health Economics Research, Inc. Waltham, MA (2000).
-#'   \url{https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Reports/Downloads/Pope_2000_2.pdf}
+#'   \url{https://www.cms.gov/research-statistics-data-and-systems/statistics-trends-and-reports/reports/downloads/pope_2000_2.pdf}
 #'
 #'   Risk Adjustment, Centers for Medicare and Medicaid Services
-#'   \url{https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/Risk-Adjustors.html}
+#'   \url{https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/risk-adjustment}
 #' @name icd9_map_hcc
 #' @aliases icd9_map_cc icd10_map_cc icd_map_cc_hcc
 NULL
@@ -154,11 +153,11 @@ NULL
 #' This file contains the updated ICD9 version that includes categories
 #' for Mental Health and Substance Abuse. More information on the
 #' ICD-9-CM data set can be found
-#' \url{https://www.hcup-us.ahrq.gov/toolssoftware/ccs/ccs.jsp}.
+#' \url{https://hcup-us.ahrq.gov/toolssoftware/ccs/ccs.jsp}.
 #'
 #' The file \code{icd10_map_ccs} contains the 2018.1 ICD10 Version of
 #' the mapping. More information on the ICD10 code set can be found at
-#' \url{https://www.hcup-us.ahrq.gov/toolssoftware/ccs10/ccs10.jsp}
+#' \url{https://hcup-us.ahrq.gov/toolssoftware/ccs10/ccs10.jsp}
 #' @family comorbidity maps
 #' @family comorbidities
 #' @seealso \code{\link{comorbid_ccs}} \code{\link{icd9_comorbid_ccs}}
@@ -216,12 +215,11 @@ NULL
 #' @references Feudtner C, Feinstein JA, Zhong W, Hall M, Dai D.
 #'   Pediatric complex chronic conditions classification system version
 #'   2: updated for ICD-10 and complex medical technology dependence and
-#'   transplantation. BMC Pediatr. 2014 Aug8;14:199. doi:
-#'   10.1186/1471-2431-14-199.
-#'   \url{https://www.ncbi.nlm.nih.gov/pubmed/25102958}
+#'   transplantation. BMC Pediatr. 2014 Aug8;14:199.
+#'   \doi{10.1186/1471-2431-14-199}
 #' @family comorbidity maps
 #' @family comorbidities
-#' @seealso \url{https://feudtnerlab.research.chop.edu/ccc_version_2.php}
+#' @seealso \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC4134331/}
 #' @name icd9_map_pccc
 #' @aliases icd9_map_pccc_dx icd9_map_pccc_pcs icd10_map_pccc_dx
 #'   icd10_map_pccc_pcs
@@ -246,7 +244,7 @@ NULL
 #' @family comorbidities
 #' @seealso \code{\link{comorbid}} \code{\link{icd9_comorbid}}
 #'   \code{\link{icd10_comorbid}}
-#'   \url{https://www.hcup-us.ahrq.gov/toolssoftware/procedureicd10/procedure_icd10.jsp}
+#'   \url{https://hcup-us.ahrq.gov/toolssoftware/procedureicd10/procedure_icd10.jsp}
 #' @name icd10_map_ahrq_pcs
 #' @docType data
 #' @keywords datasets

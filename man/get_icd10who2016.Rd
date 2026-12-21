@@ -5,7 +5,7 @@
 \alias{get_icd10who2016}
 \title{2016 WHO ICD-10 data}
 \source{
-\url{http://www.who.int}
+\url{https://www.who.int/}
 }
 \description{
 This data must be downloaded on a per-user basis. A prompt is given when the
