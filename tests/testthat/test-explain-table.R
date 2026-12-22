@@ -57,10 +57,10 @@ test_that("condensing explain_table generates correct columns", {
     condense_explain_table_worker(dat),
     structure(
       list(
-        code = structure(1L, .Label = "123", class = "factor"),
+        code = structure(1L, levels = "123", class = "factor"),
         condensed_codes = "123, 123.4", condensed_num = 2L
       ),
-      .Names = c("three_digit", "condensed_codes", "condensed_num"),
+      names = c("three_digit", "condensed_codes", "condensed_num"),
       row.names = c(NA, -1L), class = "data.frame"
     )
   )
