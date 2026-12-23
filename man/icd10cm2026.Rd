@@ -5,7 +5,7 @@
 \alias{icd10cm2026}
 \title{United States ICD-10-CM}
 \source{
-\url{http://www.cdc.gov/nchs/icd/icd10cm.htm}
+\url{https://www.cdc.gov/nchs/icd/icd-10-cm/index.html}
 }
 \description{
 The public domain modified ICD-10 classification as published in the public
@@ -23,20 +23,20 @@ Format:  data frame, with columns for code, leaf status (0 or 1),
 }
 
 \references{
-\url{https://www.cms.gov/Medicare/Coding/ICD10/}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2018-ICD-10-PCS-Tables-And-Index.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2018-ICD-10-PCS-Order-File.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2017-PCS-Code-Tables.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2017-PCS-Long-Abbrev-Titles.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2016-Code-Descriptions-in-Tabular-Order.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2015-code-descriptions.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2015-tables-index.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2015-Code_Tables-and-Index.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2015-PCS-long-and-abbreviated-titles.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2014-ICD10-Code-Descriptions.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2014-ICD10-Code-Tables-and-Index.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2014-Code-Tables-and-Index.zip}
-  \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2014-PCS-long-and-abbreviated-titles.zip}
+\url{https://www.cms.gov/medicare/coding-billing/icd-10-codes}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2018-icd-10-pcs-tables-and-index.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2018-icd-10-pcs-order-file.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2017-pcs-code-tables.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2017-pcs-long-abbrev-titles.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2016-code-descriptions-in-tabular-order.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2015-code-descriptions.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2015-tables-index.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2015-code_tables-and-index.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2015-pcs-long-and-abbreviated-titles.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2014-icd10-code-descriptions.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2014-icd10-code-tables-and-index.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2014-code-tables-and-index.zip}
+  \url{https://www.cms.gov/medicare/coding/icd10/downloads/2014-pcs-long-and-abbreviated-titles.zip}
 }
 \seealso{
 \code{\link{get_icd10cm2014}} \code{\link{get_icd10cm2015}}

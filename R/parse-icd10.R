@@ -10,14 +10,14 @@
 #' @param save_pkg_data Save specific year diagnostic codes in the package data
 #'   directory for CRAN package. All data retrieved is saved in the user cache
 #'   regardless.
-#' @source \url{https://www.cms.gov/Medicare/Coding/ICD10} also available from
+#' @source \url{https://www.cms.gov/medicare/coding-billing/icd-10-codes} also available from
 #'   \url{http://www.cdc.gov/nchs/data/icd/icd10cm/2016/ICD10CM_FY2016_code_descriptions.zip}.
 #'
 #' @references
-#' \href{https://www.cms.gov/Medicare/Coding/ICD10/downloads/icd-10quickrefer.pdf}{CMS
+#' \href{https://www.cms.gov/medicare/coding/icd10/downloads/icd-10quickrefer.pdf}{CMS
 #' ICD-10 Quick Reference}
-#' \href{https://www.cdc.gov/nchs/icd/icd10cm.htm#FY\%202019\%20release\%20of\%20ICD-10-CM}{CDC
-#' copy of ICD-10-CM for 2019}
+#' \href{https://www.cdc.gov/nchs/icd/icd-10-cm/index.html}{CDC
+#' ICD-10-CM page}
 #' @keywords internal datagen
 #' @noRd
 .parse_icd10cm_all <- function(save_pkg_data = FALSE, ...) {

@@ -40,9 +40,9 @@ test_that("guess type from a data frame with no class set on column", {
     list(
       visit_id = integer(0),
       code = character(0),
-      poa = structure(integer(0), .Label = character(0), class = "factor")
+      poa = structure(integer(0), levels = character(0), class = "factor")
     ),
-    .Names = c("visit_id", "code", "poa"),
+    names = c("visit_id", "code", "poa"),
     row.names = integer(0), class = "data.frame"
   )
 

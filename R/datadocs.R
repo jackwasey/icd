@@ -26,7 +26,7 @@
 #' @docType data
 #' @source
 # nolint start
-#' \url{http://www.cms.gov/Medicare/Coding/ICD9ProviderDiagnosticCodes/codes.html}
+#' \url{https://www.cms.gov/medicare/coding-billing/icd-10-codes/icd-9-cm-diagnosis-procedure-codes-abbreviated-and-full-code-titles}
 # nolint end
 #'
 #' @details Format: list with chapter/sub-chapter or major names stored in list
@@ -93,23 +93,13 @@ NULL
 #' @docType data
 #' @keywords datasets
 #' @details Format:  data frame
-#' @source
-#' \url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icd9cm.asp}
 #' @source Rich text descriptions here:
-#'   \url{http://www.cdc.gov/nchs/icd/icd9cm.htm}
+#'   \url{https://archive.cdc.gov/www_cdc_gov/nchs/icd/icd9cm.htm}
 # nolint start
-#'   \url{http://www.cms.gov/Medicare/Coding/ICD9ProviderDiagnosticCodes/codes.html}
+#'   \url{https://www.cms.gov/medicare/coding-billing/icd-10-codes/icd-9-cm-diagnosis-procedure-codes-abbreviated-and-full-code-titles}
 # nolint end
 #'    This page has versions 23 to 32 (2005 to 2014). At present, only the 2014
 #'   data is included in this package.
-#' @source
-#' \url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icd9abb.asp}
-#' @source
-#' \url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icd9cm.asp}
-#' @source
-#' \url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icdcm.asp}
-#' @source
-#' \url{http://wonder.cdc.gov/wonder/sci_data/codes/icd9/type_txt/icd9abb.asp}
 #' @name icd9cm_hierarchy
 NULL
 
@@ -123,26 +113,26 @@ NULL
 #' @section Editions: There are annual revisions to this data in the US.
 #' @seealso \code{\link{get_icd10cm2014}} \code{\link{get_icd10cm2015}}
 #'   \code{\link{get_icd10cm2017}} \code{\link{get_icd10cm2018}}
-#' @source \url{http://www.cdc.gov/nchs/icd/icd10cm.htm}
+#' @source \url{https://www.cdc.gov/nchs/icd/icd-10-cm/index.html}
 #' @docType data
 #' @keywords datasets
 #' @details Format:  data frame, with columns for code, leaf status (0 or 1),
 #'   short and long descriptions.
-#' @references \url{https://www.cms.gov/Medicare/Coding/ICD10/}
+#' @references \url{https://www.cms.gov/medicare/coding-billing/icd-10-codes}
 # nolint start
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2018-ICD-10-PCS-Tables-And-Index.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2018-ICD-10-PCS-Order-File.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2017-PCS-Code-Tables.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2017-PCS-Long-Abbrev-Titles.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2016-Code-Descriptions-in-Tabular-Order.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2015-code-descriptions.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2015-tables-index.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2015-Code_Tables-and-Index.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2015-PCS-long-and-abbreviated-titles.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2014-ICD10-Code-Descriptions.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2014-ICD10-Code-Tables-and-Index.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2014-Code-Tables-and-Index.zip}
-#'   \url{https://www.cms.gov/Medicare/Coding/ICD10/Downloads/2014-PCS-long-and-abbreviated-titles.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2018-icd-10-pcs-tables-and-index.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2018-icd-10-pcs-order-file.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2017-pcs-code-tables.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2017-pcs-long-abbrev-titles.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2016-code-descriptions-in-tabular-order.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2015-code-descriptions.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2015-tables-index.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2015-code_tables-and-index.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2015-pcs-long-and-abbreviated-titles.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2014-icd10-code-descriptions.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2014-icd10-code-tables-and-index.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2014-code-tables-and-index.zip}
+#'   \url{https://www.cms.gov/medicare/coding/icd10/downloads/2014-pcs-long-and-abbreviated-titles.zip}
 # nolint end
 #' @name icd10cm2026
 NULL
@@ -256,7 +246,7 @@ NULL
 #' This data must be downloaded on a per-user basis. A prompt is given when the
 #' data is first attempted to be accessed.
 #' @name get_icd10who2016
-#' @source \url{http://www.who.int}
+#' @source \url{https://www.who.int/}
 #' @docType data
 #' @keywords datasets
 #' @export
@@ -267,7 +257,7 @@ NULL
 #' This data must be downloaded on a per-user basis. A prompt is given when the
 #' data is first attempted to be accessed.
 #' @name get_icd10who2008fr
-#' @source \url{http://www.who.int}
+#' @source \url{https://www.who.int/}
 #' @docType data
 #' @keywords datasets
 #' @export
@@ -309,7 +299,7 @@ NULL
 #' @seealso \code{get_icd10cm2014_pc} \code{get_icd10cm2015_pc}
 #'   \code{get_icd10cm2016_pc} \code{get_icd10cm2017_pc}
 #'   \code{get_icd10cm2018_pc}
-#' \url{https://www.cms.gov/Medicare/Coding/ICD10/downloads/pcs_refman.pdf}
+#' \url{https://www.cms.gov/medicare/coding/icd10/downloads/pcs_refman.pdf}
 #' @docType data
 #' @keywords datasets
 #' @export
@@ -384,7 +374,7 @@ NULL
 #'   \code{long_desc}.
 #' @source
 # nolint start
-#' \url{http://www.cms.gov/Medicare/Coding/ICD9ProviderDiagnosticCodes/codes.html}
+#' \url{https://www.cms.gov/medicare/coding-billing/icd-10-codes/icd-9-cm-diagnosis-procedure-codes-abbreviated-and-full-code-titles}
 # nolint end
 #' @name get_icd9cm2014_leaf
 #' @aliases get_cd9cm2005_leaf get_icd9cm2006_leaf get_icd9cm2007_leaf
@@ -530,7 +520,7 @@ get_icd10cm_latest <- function() {
 #' errors in the data due to coding or processing}
 #' @source
 # nolint start
-#' \url{http://www.healthvermont.gov/health-statistics-vital-records/health-care-systems-reporting/hospital-discharge-data}
+#' \url{https://gmcboard.vermont.gov/intro-to-data-sources}
 # nolint end
 #' @details Format:  CSV original, minimally processed into R data frame.
 #' @keywords datasets

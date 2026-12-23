@@ -4,7 +4,7 @@
 #'
 #' The ICD/HCC mappings were obtained from CMS
 # nolint start
-#' \href{https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/Risk-Adjustors.html}{
+#' \href{https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/risk-adjustment}{
 #' Medicare Risk Adjustors}. Due to the complex file structure of the original
 # nolint end
 #' data (many nested zip files), they have been organized in the folder
@@ -156,7 +156,7 @@
 #'
 #' The CMS Hierarchical Condition Categories are created by applying a series of
 #' rules to the Condition Categories (CC) These rules were obtained from CMS
-#' \href{https://www.cms.gov/Medicare/Health-Plans/MedicareAdvtgSpecRateStats/Risk-Adjustors.html}{
+#' \href{https://www.cms.gov/medicare/payment/medicare-advantage-rates-statistics/risk-adjustment}{
 #' Medicare Risk Adjustors}. Due to the complex file structure of the original
 #' data (many nested zip files), they have been organized manually in the folder
 #' \code{data/icd_hcc_rawdata/hierarchy}.

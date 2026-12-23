@@ -89,7 +89,7 @@ van_walraven(mydf, return_df = TRUE)
 van Walraven C, Austin PC, Jennings A, Quan H, Forster AJ. A
   Modification to the Elixhauser Comorbidity Measures Into a Point System for
   Hospital Death Using Administrative Data. Med Care. 2009; 47(6):626-633.
-  \url{http://www.ncbi.nlm.nih.gov/pubmed/19433995}
+  \doi{10.1097/MLR.0b013e31819432e5}
 }
 \author{
 wmurphyrd

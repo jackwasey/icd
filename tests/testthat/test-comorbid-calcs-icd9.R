@@ -405,7 +405,7 @@ test_that("Charlson/Deyo comorbidities for a single patient, one icd9", {
         DM = FALSE, DMcx = FALSE, Paralysis = FALSE, Renal = FALSE,
         Cancer = FALSE, LiverSevere = FALSE, Mets = FALSE, HIV = TRUE
       ),
-      .Names = c(
+      names = c(
         "visit_id",
         "MI", "CHF", "PVD", "Stroke", "Dementia", "Pulmonary",
         "Rheumatic", "PUD", "LiverMild", "DM", "DMcx", "Paralysis",

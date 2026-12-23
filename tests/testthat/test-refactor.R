@@ -294,7 +294,7 @@ test_that("big bad factor frmo github133 test", {
       14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L,
       14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L
     ),
-    .Label = c(
+    levels = c(
       "R2243",
       "L03116", "R64", "Z681", "L52", "F79", "K121", "D539", "E876",
       "D473", "L219", "L0889", "D638", NA, "R079", "I4891", "I5031",
@@ -345,7 +345,7 @@ test_that("big bad factor frmo github133 test", {
       65L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L,
       14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L, 14L
     ),
-    .Label = c(
+    levels = c(
       "R2243",
       "L03116", "R64", "Z681", "L52", "F79", "K121", "D539", "E876",
       "D473", "L219", "L0889", "D638", NA, "R079", "I4891", "I5031",
@@ -390,7 +390,7 @@ test_that("crash case", {
   f <- factor(c(NA, "a"), levels = c(NA, "a"), exclude = NULL)
   expect_identical(
     refactor(f, c("a", "b")),
-    structure(c(NA, 1L), .Label = c("a", "b"), class = "factor")
+    structure(c(NA, 1L), levels = c("a", "b"), class = "factor")
   )
 })
 

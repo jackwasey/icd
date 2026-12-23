@@ -5,9 +5,8 @@
 #' vector will just contain the parents of those codes. Any additional codes
 #' which did not have all the siblings present are retained. This can be thought
 #' of as the inverse operation to \code{children}.
+#' @templateVar icd9AnyName x
 #' @template icd9-any
-#' @template icd9-short
-#' @template icd9-decimal
 #' @template short_code
 #' @template dotdotdot
 #' @examples

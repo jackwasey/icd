@@ -86,7 +86,7 @@ test_twenty <- structure(
         17L, 1L, 14L, 10L, 13L, 11L, 8L, 6L,
         18L, 2L, 7L, 19L, 3L, 5L, 20L, 16L, 12L, 4L, 15L, 9L
       ),
-      .Label = c(
+      levels = c(
         "04104", "1912", "2449", "2949", "29680", "4254", "4371",
         "4530", "5070", "59370", "5990", "71595", "74689", "7757",
         "85226", "V153", "77182", "45341", "78097", "V1529"
@@ -98,7 +98,7 @@ test_twenty <- structure(
       "Y", "Y", "Y", "Y", "E", "E", "Y", "Y", "Y", "N"
     )
   ),
-  .Names = c("visit_id", "icd9Code", "poa"),
+  names = c("visit_id", "icd9Code", "poa"),
   row.names = 5000000:5000019,
   class = "data.frame"
 )

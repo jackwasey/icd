@@ -5,7 +5,7 @@
 \alias{vermont_dx}
 \title{Hospital discharge data from Vermont}
 \source{
-\url{http://www.healthvermont.gov/health-statistics-vital-records/health-care-systems-reporting/hospital-discharge-data}
+\url{https://gmcboard.vermont.gov/intro-to-data-sources}
 }
 \description{
 Anonymous data from public Vermont source for 2013

@@ -24,11 +24,11 @@ contains the numeric representations of all of the codes.
 This file contains the updated ICD9 version that includes categories
 for Mental Health and Substance Abuse. More information on the
 ICD-9-CM data set can be found
-\url{https://www.hcup-us.ahrq.gov/toolssoftware/ccs/ccs.jsp}.
+\url{https://hcup-us.ahrq.gov/toolssoftware/ccs/ccs.jsp}.
 
 The file \code{icd10_map_ccs} contains the 2018.1 ICD10 Version of
 the mapping. More information on the ICD10 code set can be found at
-\url{https://www.hcup-us.ahrq.gov/toolssoftware/ccs10/ccs10.jsp}
+\url{https://hcup-us.ahrq.gov/toolssoftware/ccs10/ccs10.jsp}
 }
 \seealso{
 \code{\link{comorbid_ccs}} \code{\link{icd9_comorbid_ccs}}

@@ -145,7 +145,7 @@
   }
   zipfile <- tempfile(fileext = ".zip")
   on.exit(unlink(zipfile), add = TRUE)
-  extra <- ifelse(insecure, "--insecure --silent --fail", "--fail")
+  extra <- ifelse(insecure, "--insecure --silent --location --fail", "--location --fail")
   if (.verbose() && !is.null(dl_msg)) message(dl_msg)
   # newer R errors on a non-zero curl exit, older R returns the exit code
   dl_code <- tryCatch(

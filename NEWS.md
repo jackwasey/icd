@@ -4,10 +4,11 @@
 
 * Bundled ICD-10-CM data now includes FY2020 through FY2026, with FY2026 as the new default dataset (was FY2019).
 * Dropped ICD-10-BE (Belgian) class support.
-* Fixed the French ICD-10-FR (CIM-10) download URL, which had gone stale, to a working ATIH link.
+* Fixed data downloads that had stopped working after ATIH (French ICD-10-FR) and CMS moved their files.
 * Switched legacy ICD-9-CM CDC downloads from FTP to HTTPS.
 * Restored compatibility with modern R and C++ toolchains: fixed compilation errors under clang 17 (#218), and resolved `R CMD check` failures on R 4.1+, including replacing the autoconf build with a static `Makevars` (#219).
 * Fixed the `icd.interact` setting returning `NA` on its first use in a session, plus other minor issues found while testing this release.
+* Fixed `comorbid()` ignoring decimal ICD-10 maps (#221, thanks @chenyangsu).
 
 ## Version 4.0.9.9000
 
@@ -39,7 +40,7 @@
 * Major update. Highlights include: wide/long data both handled efficiently without conversion; WHO, France, Belgium ICD-10 codes; more comprehensive ICD-10 comorbidity maps to span historic ICD-10 versions
 * The ICD-10 comorbidity maps have been expanded to include the union of all codes for each year in which ICD-10-CM and WHO ICD-10 are available. E.g., HIV in WHO scheme has more detail than the US version. (The ICD-9 code algorithm does not rely on exact ICD-10 codes in maps, so is unchanged). This will flag a few more comorbidities than before, especially when data doesn't correspond to the most recent map. CCS maps are only expanded over history ICD-10-CM since they are US-oriented. This is an important user-facing change which will improve capture of comorbidities in international and historic ICD-10 data. Again, ICD-9 computations are unaffected.
 * Thanks to @vitallish for update to CCS maps see #163, #168
-* Framework for using WHO ICD-10 codes, which `icd`  will download as needed from the WHO web site. English and French are available, but currently only for the years 2016 and 2008 respectively. (Note from the future: the `icd.data` package is completely deprecated, never updated, and should be uninstalled, except in the case of reproducible research, when the [CRAN Archive](https://cran.r-project.org/src/contrib/Archive/) should be consulted, [MRAN](https://mran.microsoft.com/packages), etc..)
+* Framework for using WHO ICD-10 codes, which `icd`  will download as needed from the WHO web site. English and French are available, but currently only for the years 2016 and 2008 respectively. (Note from the future: the `icd.data` package is completely deprecated, never updated, and should be uninstalled, except in the case of reproducible research, when the [CRAN Archive](https://cran.r-project.org/src/contrib/Archive/) should be consulted, MRAN, etc..)
 * Access to French and Dutch translations of ICD-10-CM, used in Belgium.
 * Handle 'wide' format data much more efficiently, without having to convert to long format first.
 * Add ICD-9 and ICD-10 WHO and US Clinical Modification procedure codes. 
@@ -83,7 +84,7 @@
 * fix regression where codes appearing in two comorbidities would only count once
 * default best-effort ordering of identifiers (e.g. Visit ID, Encounter, Patient ID) is done. There are many cases where this is not possible (disordered input data), or obvious (the IDs are given as a factor, where the factor level order does not resemble the order of appearance in the vector). For performance, this can be turned off using `restore_id_order = FALSE` in comorbidity calculations.
 * added `icd9_comorbid_charlson` and `icd10_comorbid_charlson` as synonyms for the Quan/Deyo comorbidity calculations. `comorbid_charlson` will infer the ICD type.
-* depend on new package [icd.data](https://github.com/jackwasey/icd.data) for large, rarely modified data files. (Note from the future: the `icd.data` package is completely deprecated, never updated, and should be uninstalled, except in the case of reproducible research, when the [CRAN Archive](https://cran.r-project.org/src/contrib/Archive/) should be consulted, [MRAN](https://mran.microsoft.com/packages), etc..)
+* depend on new package [icd.data](https://github.com/jackwasey/icd.data) for large, rarely modified data files. (Note from the future: the `icd.data` package is completely deprecated, never updated, and should be uninstalled, except in the case of reproducible research, when the [CRAN Archive](https://cran.r-project.org/src/contrib/Archive/) should be consulted, MRAN, etc..)
  
 ## Version 3.1.2
 

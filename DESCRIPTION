@@ -5,9 +5,14 @@ Version: 4.0.10
 Authors@R:
     c(person(given = "Jack O.",
              family = "Wasey",
-             role = c("aut", "cre", "cph"),
+             role = c("aut", "cph"),
              email = "jack@jackwasey.com",
              comment = c(ORCID = "0000-0003-3738-4637")),
+      person(given = "James",
+             family = "Braithwaite",
+             role = c("aut", "cre"),
+             email = "braithwj@ohsu.edu",
+             comment = c(ORCID = "0009-0008-8322-6676")),
       person(given = "William",
              family = "Murphy",
              role = "ctb",
@@ -45,7 +50,7 @@ Authors@R:
       person(given = "R Core Team",
              role = c("aut", "cph"),
              comment = "m4 script for OpenMP detection."))
-Maintainer: Jack O. Wasey <jack@jackwasey.com>
+Maintainer: James Braithwaite <braithwj@ohsu.edu>
 Description: Calculate comorbidities, medical risk scores, and
     work very quickly and precisely with ICD-9 and ICD-10 codes. This
     package enables a work flow from raw tables of ICD codes in hospital
@@ -63,10 +68,12 @@ BugReports: https://github.com/jackwasey/icd/issues
 Depends:
     R (>= 3.5)
 Imports:
-    methods,
-    Rcpp (>= 0.12.3)
-Suggests:
     graphics,
+    methods,
+    Rcpp (>= 0.12.3),
+    stats,
+    utils
+Suggests:
     httr,
     jsonlite,
     knitr,
@@ -75,9 +82,7 @@ Suggests:
     rmarkdown (>= 1.11),
     RODBC,
     roxygen2 (>= 5.0.0),
-    stats,
     testthat (>= 0.11.1),
-    utils,
     xml2
 LinkingTo:
     Rcpp (>= 0.12.3),

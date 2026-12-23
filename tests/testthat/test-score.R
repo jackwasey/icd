@@ -69,12 +69,12 @@ test_that("Charlson score", {
     ),
     structure(list(
       visit_id = structure(1:3,
-        .Label = c("a", "b", "c"),
+        levels = c("a", "b", "c"),
         class = "factor"
       ),
       Charlson = c(1, 1, 6)
     ),
-    .Names = c("visit_id", "Charlson"),
+    names = c("visit_id", "Charlson"),
     row.names = c(NA, -3L),
     class = "data.frame"
     )
@@ -94,7 +94,7 @@ test_that("Charlson score", {
       visit_id = c("a", "b", "c"),
       Charlson = c(1, 1, 6)
     ),
-    .Names = c("visit_id", "Charlson"),
+    names = c("visit_id", "Charlson"),
     row.names = c(NA, -3L),
     class = "data.frame"
     )
@@ -109,7 +109,7 @@ test_that("Charlson score", {
       visit_id = factor(c("a", "b", "c")),
       Charlson = c(1, 1, 6)
     ),
-    .Names = c("visit_id", "Charlson"),
+    names = c("visit_id", "Charlson"),
     row.names = c(NA, -3L),
     class = "data.frame"
     )
@@ -126,7 +126,7 @@ test_that("Charlson score", {
       v = c("a", "b", "c"),
       Charlson = c(1, 1, 6)
     ),
-    .Names = c("v", "Charlson"),
+    names = c("v", "Charlson"),
     row.names = c(NA, -3L),
     class = "data.frame"
     )
@@ -145,7 +145,7 @@ test_that("Charlson score", {
       v2 = c("a", "b", "c"),
       Charlson = c(1, 1, 6)
     ),
-    .Names = c("v2", "Charlson"),
+    names = c("v2", "Charlson"),
     row.names = c(NA, -3L),
     class = "data.frame"
     )

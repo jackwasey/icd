@@ -19,7 +19,7 @@ data frames with columns \code{code}, \code{short_desc}, and
   \code{long_desc}.
 }
 \source{
-\url{http://www.cms.gov/Medicare/Coding/ICD9ProviderDiagnosticCodes/codes.html}
+\url{https://www.cms.gov/medicare/coding-billing/icd-10-codes/icd-9-cm-diagnosis-procedure-codes-abbreviated-and-full-code-titles}
 }
 \description{
 ICD-9-CM, just billable/leaf codes

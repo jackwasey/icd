@@ -18,6 +18,6 @@ the US CMS. There is no directory of WHO ICD procedure codes.
 \code{get_icd10cm2014_pc} \code{get_icd10cm2015_pc}
   \code{get_icd10cm2016_pc} \code{get_icd10cm2017_pc}
   \code{get_icd10cm2018_pc}
-\url{https://www.cms.gov/Medicare/Coding/ICD10/downloads/pcs_refman.pdf}
+\url{https://www.cms.gov/medicare/coding/icd10/downloads/pcs_refman.pdf}
 }
 \keyword{datasets}

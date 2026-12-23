@@ -204,7 +204,7 @@ test_that("data frame subsetting doesn't incorrectly set class on columns", {
         icd9 = c("icd9", "character"),
         poa = "factor"
       ),
-      .Names = c("visit_id", "icd9", "poa")
+      names = c("visit_id", "icd9", "poa")
     )
   )
 })

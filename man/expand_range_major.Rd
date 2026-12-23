@@ -16,7 +16,17 @@ expand_range_major(start, end, defined = TRUE)
 \method{expand_range_major}{icd9}(start, end, defined = TRUE)
 }
 \arguments{
-\item{...}{arguments passed on to other functions}
+\item{start, end}{is a character vector of ICD-9 codes. If fewer than five
+characters is given in a code, then the digits are greedily assigned to
+hundreds, then tens, then units, before the decimal parts. E.g., \code{10}
+becomes \code{010}, not \code{0010} or \code{00010}.}
+
+\item{defined}{single logical value, if \code{TRUE}, will limit the search to
+those codes which appear in the official list, not just syntactically valid
+codes. Since nearly valid, out-dated or new codes may be missed, not
+limiting to officially defined values will be useful. Ultimately, there
+will need to be annual (and all-time) official lists of codes and the
+ability to test against a list for the year of the ICD-9 coding.}
 }
 \description{
 Expand a pair of major codes into a range of major codes.

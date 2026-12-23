@@ -1,6 +1,6 @@
 #' Generate \code{vermont_dx} data
 #'
-#' Process data from \href{healthvermont.gov}{Health Vermont}
+#' Process data from \href{https://www.healthvermont.gov/}{Health Vermont}
 #' @template parse-template
 #' @examples
 #' \dontrun{

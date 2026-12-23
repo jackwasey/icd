@@ -20,8 +20,7 @@ and now would impact this mapping.
 Sharabiani, Mansour T. A., Paul Aylin, and Alex Bottle.
   "Systematic Review of Comorbidity Indices for Administrative Data."
   Medical Care December 2012 50, no. 12 (2012): 1109-18.
-  doi:10.1097/MLR.0b013e31825f64d0.
-  \url{http://www.ncbi.nlm.nih.gov/pubmed/22929993}
+  \doi{10.1097/MLR.0b013e31825f64d0}
 
   Elixhauser, Anne, Claudia Steiner, D. Robert Harris, and Rosanna M.
   Coffey. "Comorbidity Measures for Use with Administrative Data."

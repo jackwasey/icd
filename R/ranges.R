@@ -135,7 +135,7 @@ expand_range.icd10cm <- function(start,
 #' Primarily for internal use
 #' @examples
 #' expand_range_major("100", "102")
-#' @template dotdotdot
+#' @inheritParams expand_range
 #' @export
 expand_range_major <- function(start, end, defined = TRUE) {
   UseMethod("expand_range_major")

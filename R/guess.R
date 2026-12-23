@@ -11,7 +11,6 @@
 #'
 #' @param x input data
 #' @template short_code
-#' @param n number of elements or rows to sample
 #' @export
 #' @keywords internal
 guess_version <- function(x, short_code, ...) {
